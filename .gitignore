@@ -1,0 +1,29 @@
+# Python 编译文件
+__pycache__/
+*.py[cod]
+
+# 虚拟环境
+venv/
+env/
+.env
+
+# Jupyter Notebook 检查点
+.ipynb_checkpoints/
+
+# IDE 设置
+.vscode/
+.idea/
+
+# 数据文件 (通常不上传原始大文件，但小文件可视情况保留)
+# 这里我们保留 raw 以便他人运行，但忽略处理过程中的文件
+# data/raw/ 
+data/processed/
+
+# 结果文件
+# models/
+# reports/figures/
+# submission.csv
+
+# 操作系统文件
+.DS_Store
+Thumbs.db
